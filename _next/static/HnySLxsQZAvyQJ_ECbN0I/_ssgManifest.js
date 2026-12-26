@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fartists\u002F[slug]","\u002Fwinners\u002F[date]","\u002Fwinners\u002F[date]\u002Fentries.json","\u002Fwinners\u002F[date]\u002Frecord.json"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
